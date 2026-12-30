@@ -41,10 +41,6 @@ Your keys are made on your phone and stay there.
 - **OPRTN:** write a message on the blockchain, and read the messages others left. Once it is on the blockchain, nobody can change or delete it.
 - **Encrypted storage:** with a second password that opens a decoy, in case someone forces you to unlock the app, and a third that wipes all data.
 
-**What it needs**
-
-- Android 7.0 or later.
-
 **Where to get it**
 
 - Install **[OPRTN from Zapstore](https://zapstore.dev/apps/com.oprtn.wallet)**.
