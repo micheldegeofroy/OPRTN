@@ -36,12 +36,10 @@ Your keys are made on your phone and stay there.
 **What it does**
 
 - **Wallets of every kind:** SegWit, Taproot and Legacy, vaults that need several keys (multisig), and watch-only wallets.
-- **Your own server:** connect to your own Electrum server or Bitcoin node.
-- **Control over each payment:** choose which coins you spend, and raise the fee of a payment that is stuck.
-- **Messages on Bitcoin:** write a short message into a payment, and read the messages in others. Once it is in a block, nobody can change or delete it.
-- **Encrypted storage:** with a second password that opens a decoy, in case someone forces you to unlock the app.
-
-There is no Lightning in this wallet.
+- **Servers:** works right away with public Electrum servers. You can use your own Electrum server or Bitcoin node instead.
+- **Coin Control:** choose which coins you spend, and raise the fee of a payment that is stuck.
+- **OPRTN:** write a message on the blockchain, and read the messages others left. Once it is on the blockchain, nobody can change or delete it.
+- **Encrypted storage:** with a second password that opens a decoy, in case someone forces you to unlock the app, and a third that wipes all data.
 
 **What it needs**
 
@@ -94,7 +92,3 @@ apksigner verify --print-certs oprtn.apk
 
 > [!WARNING]
 > **An agent with this wallet can spend everything in it.** There are no limits and no approvals. Keep no more in it than you can afford to lose, and back up the seed phrase and the passphrase. Nobody can recover them.
-
----
-
-<sub>This repository has the compiled versions, their checksums and their guides. The source code is not here.</sub>
