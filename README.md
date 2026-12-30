@@ -20,7 +20,7 @@ No account · No telemetry · No OPRTN servers · Bitcoin only
 | | For | Version | Get it |
 | --- | --- | --- | --- |
 | **[Android wallet](#android-wallet)** | People | 8.0.2 | [Zapstore](https://zapstore.dev/apps/com.oprtn.wallet) or [APK](https://github.com/micheldegeofroy/OPRTN/releases/tag/android-v8.0.2) |
-| **[Agent wallet](#agent-wallet)** | AI agents | 0.4.0 | [Releases](https://github.com/micheldegeofroy/OPRTN/releases) |
+| **[Agent wallet](#agent-wallet)** | AI agents | 0.4.2 | [Releases](https://github.com/micheldegeofroy/OPRTN/releases) |
 | **[iOS wallet](#ios-wallet)** | People | In development | Not yet |
 
 ## Android wallet
@@ -77,11 +77,11 @@ apksigner verify --print-certs oprtn.apk
 
 **How to check it**
 
-Download the `.sha256` file too, into the same folder. For version 0.4.0:
+Download the `.sha256` file too, into the same folder. For version 0.4.2:
 
 ```sh
-sha256sum -c oprtn-agent-0.4.0.zip.sha256        # Linux
-shasum -a 256 -c oprtn-agent-0.4.0.zip.sha256    # macOS
+sha256sum -c oprtn-agent-0.4.2.zip.sha256        # Linux
+shasum -a 256 -c oprtn-agent-0.4.2.zip.sha256    # macOS
 ```
 
 It must say `OK`.
