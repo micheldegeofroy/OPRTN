@@ -20,7 +20,7 @@ No account · No telemetry · No OPRTN servers · Bitcoin only
 | | For | Version | Get it |
 | --- | --- | --- | --- |
 | **[Android wallet](#android-wallet)** | People | 8.0.2 | [Zapstore](https://zapstore.dev/apps/com.oprtn.wallet) |
-| **[Agent wallet](#agent-wallet)** | AI agents | 0.4.0 | [Releases](https://github.com/micheldegeofroy/OPRTN/releases) |
+| **[Agent wallet](#agent-wallet)** | AI agents | In development | Not yet |
 | **[iOS wallet](#ios-wallet)** | People | In development | Not yet |
 
 ## Android wallet
@@ -73,18 +73,7 @@ apksigner verify --print-certs oprtn.apk
 
 **Where to get it**
 
-- Download the newest version from [Releases](https://github.com/micheldegeofroy/OPRTN/releases). `START-HERE.md` in the zip goes from the installation to the first payment.
-
-**How to check it**
-
-Download the `.sha256` file too, into the same folder. For version 0.4.0:
-
-```sh
-sha256sum -c oprtn-agent-0.4.0.zip.sha256        # Linux
-shasum -a 256 -c oprtn-agent-0.4.0.zip.sha256    # macOS
-```
-
-It must say `OK`.
+- There is no download yet. It will be under [Releases](https://github.com/micheldegeofroy/OPRTN/releases).
 
 ## iOS wallet
 
