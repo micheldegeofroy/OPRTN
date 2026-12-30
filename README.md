@@ -7,7 +7,7 @@
 
 # OPRTN
 
-**A Bitcoin wallet that you hold yourself, for Android and for AI agents.**
+**BTC self-custody wallet for Android, AI agents and iOS.**
 
 No account · No telemetry · No OPRTN servers · Bitcoin only
 
@@ -21,6 +21,7 @@ No account · No telemetry · No OPRTN servers · Bitcoin only
 | --- | --- | --- | --- |
 | **[Android wallet](#android-wallet)** | People | 8.0.2 | [Zapstore](https://zapstore.dev/apps/com.oprtn.wallet) |
 | **[Agent wallet](#agent-wallet)** | AI agents | 0.4.1, being checked | Not yet |
+| **iOS wallet** | People | In development | Not yet |
 
 ## Android wallet
 
