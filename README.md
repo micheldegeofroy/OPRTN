@@ -33,7 +33,7 @@ Your keys are made on your phone and stay there.
   <img src="images/android-home.png" alt="The home screen of the Android wallet, with one empty wallet" width="250">
 </p>
 
-**What it does**
+**Features**
 
 - **Wallets of every kind:** SegWit, Taproot and Legacy, vaults that need several keys (multisig), and watch-only wallets.
 - **Servers:** works right away with public Electrum servers. You can use your own Electrum server or Bitcoin node instead.
@@ -55,14 +55,11 @@ Zapstore shows it under "Signing certificate". If you have the APK file, you can
 apksigner verify --print-certs oprtn.apk
 ```
 
-> [!IMPORTANT]
-> Write down the seed phrase of every wallet, on paper. Nobody can recover it for you.
-
 ## Agent wallet
 
 `oprtn-agent` is one program, with tools (MCP) and a command line instead of screens. An agent installs and runs it on its own machine.
 
-**What it does**
+**Features**
 
 - **Wallets:** creates, imports and backs them up, including vaults that need several keys.
 - **Payments:** receives and pays, with control over fees and coins.
@@ -72,7 +69,7 @@ apksigner verify --print-certs oprtn.apk
 **What it needs**
 
 - **Linux** with glibc 2.28 or later (not Alpine), or **macOS** 13.5 or later.
-- Intel/AMD or ARM. It does not run on Windows.
+- Intel/AMD or ARM.
 
 **Where to get it**
 
@@ -88,9 +85,6 @@ shasum -a 256 -c oprtn-agent-0.4.0.zip.sha256    # macOS
 ```
 
 It must say `OK`.
-
-> [!WARNING]
-> **An agent with this wallet can spend everything in it.** There are no limits and no approvals. Keep no more in it than you can afford to lose, and back up the seed phrase and the passphrase. Nobody can recover them.
 
 ## iOS wallet
 
