@@ -7,11 +7,11 @@
 
 # OPRTN
 
-**BTC self-custody wallet for Android, AI agents and iOS.**
+**BTC self-custody wallet with OPRTN for Android, AI agents & iOS.**
 
 No account · No telemetry · No OPRTN servers · Bitcoin only
 
-[Android wallet](#android-wallet) · [Agent wallet](#agent-wallet) · [Releases](https://github.com/micheldegeofroy/OPRTN/releases)
+[Android wallet](#android-wallet) · [Agent wallet](#agent-wallet) · [iOS wallet](#ios-wallet) · [Releases](https://github.com/micheldegeofroy/OPRTN/releases)
 
 </div>
 
@@ -21,7 +21,7 @@ No account · No telemetry · No OPRTN servers · Bitcoin only
 | --- | --- | --- | --- |
 | **[Android wallet](#android-wallet)** | People | 8.0.2 | [Zapstore](https://zapstore.dev/apps/com.oprtn.wallet) |
 | **[Agent wallet](#agent-wallet)** | AI agents | 0.4.1, being checked | Not yet |
-| **iOS wallet** | People | In development | Not yet |
+| **[iOS wallet](#ios-wallet)** | People | In development | Not yet |
 
 ## Android wallet
 
@@ -92,3 +92,7 @@ apksigner verify --print-certs oprtn.apk
 
 > [!WARNING]
 > **An agent with this wallet can spend everything in it.** There are no limits and no approvals. Keep no more in it than you can afford to lose, and back up the seed phrase and the passphrase. Nobody can recover them.
+
+## iOS wallet
+
+The Android wallet is being brought to the iPhone. It is in development, and **there is no version to install yet**.
