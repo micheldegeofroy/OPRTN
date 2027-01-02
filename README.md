@@ -19,7 +19,7 @@ No account · No telemetry · No OPRTN servers · Bitcoin only
 
 | | For | Version | Get it |
 | --- | --- | --- | --- |
-| **[Android wallet](#android-wallet)** | People | 8.1.0 | [APK](https://github.com/micheldegeofroy/OPRTN/releases/tag/android-v8.1.0) or [Zapstore](https://zapstore.dev/apps/com.oprtn.wallet) (8.0.2 for now) |
+| **[Android wallet](#android-wallet)** | People | 8.1.0 | [APK](https://github.com/micheldegeofroy/OPRTN/releases/tag/android-v8.1.0) or [Zapstore](https://zapstore.dev/apps/com.oprtn.wallet) |
 | **[Agent wallet](#agent-wallet)** | AI agents | 0.4.3 | [Releases](https://github.com/micheldegeofroy/OPRTN/releases) |
 | **[iOS wallet](#ios-wallet)** | People | In development | Not yet |
 
