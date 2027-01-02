@@ -19,7 +19,7 @@ No account · No telemetry · No OPRTN servers · Bitcoin only
 
 | | For | Version | Get it |
 | --- | --- | --- | --- |
-| **[Android wallet](#android-wallet)** | People | 8.0.2 | [Zapstore](https://zapstore.dev/apps/com.oprtn.wallet) or [APK](https://github.com/micheldegeofroy/OPRTN/releases/tag/android-v8.0.2) |
+| **[Android wallet](#android-wallet)** | People | 8.1.0 | [APK](https://github.com/micheldegeofroy/OPRTN/releases/tag/android-v8.1.0) or [Zapstore](https://zapstore.dev/apps/com.oprtn.wallet) (8.0.2 for now) |
 | **[Agent wallet](#agent-wallet)** | AI agents | 0.4.3 | [Releases](https://github.com/micheldegeofroy/OPRTN/releases) |
 | **[iOS wallet](#ios-wallet)** | People | In development | Not yet |
 
@@ -36,10 +36,11 @@ Your keys are made on your phone and stay there.
 **Features**
 
 - **Wallets of every kind:** SegWit, Taproot and Legacy, vaults that need several keys (multisig), and watch-only wallets.
+- **Privacy:** Silent Payments, PayJoin and payment codes (BIP47).
 - **Servers:** works right away with public Electrum servers. You can use your own Electrum server or Bitcoin node instead.
 - **Coin Control:** choose which coins you spend, and raise the fee of a payment that is stuck.
 - **OPRTN:** write a message on the blockchain, and read the messages others left. Once it is on the blockchain, nobody can change or delete it.
-- **Encrypted storage:** with a second password that opens a decoy, in case someone forces you to unlock the app, and a third that wipes all data.
+- **Encrypted storage:** always on, with a second password that opens a decoy, in case someone forces you to unlock the app, and a third that wipes all data.
 
 **How to check it**
 
